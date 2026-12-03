@@ -6,6 +6,9 @@ on:
       - main
       - dependabot/**
 
+permissions:
+  contents: read
+
 jobs:
   deploy:
     uses: ./.github/workflows/_deploy-jira-integration.yml
