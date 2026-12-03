@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.1](https://github.com/Flagsmith/flagsmith-jira-integration/compare/v1.3.0...v1.3.1) (2026-12-03)
+
+
+### Other
+
+* **deps:** bump brace-expansion in /flagsmith-jira-app ([#94](https://github.com/Flagsmith/flagsmith-jira-integration/issues/94)) ([382b089](https://github.com/Flagsmith/flagsmith-jira-integration/commit/382b089a6840dfc74ca1415b53d7c50502f1ae99))
+
 ## [1.3.0](https://github.com/Flagsmith/flagsmith-jira-integration/compare/v1.2.1...v1.3.0) (2026-11-20)
 
 
